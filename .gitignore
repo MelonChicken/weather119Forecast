@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+
+# Colab/Notebooks
+.ipynb_checkpoints/
+
+# Data & artifacts
+2.데이터/
+results/
+model_ridge/
+model_xgboost/
+model_rf/
